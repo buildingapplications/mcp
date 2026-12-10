@@ -1,8 +1,8 @@
 {
   "name": "bilt-app-builder",
-  "displayName": "Bilt by BuildingPP",
-  "version": "1.0.1",
-  "description": "Build mobile apps with AI via Bilt (BuildingPP): create projects, instruct the agent, and track builds.",
+  "displayName": "Bilt by BuildingPP O\u00dc",
+  "version": "1.0.2",
+  "description": "Official Bilt plugin from BuildingPP O\u00dc: build mobile apps with AI, create projects, instruct the agent, and track builds.",
   "author": {
     "name": "BuildingPP O\u00dc",
     "url": "https://bilt.me"
