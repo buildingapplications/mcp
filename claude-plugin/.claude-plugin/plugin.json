@@ -1,8 +1,8 @@
 {
-  "name": "bilt",
-  "displayName": "Bilt",
+  "name": "bilt-app-builder",
+  "displayName": "Bilt App Builder",
   "version": "1.0.0",
   "description": "Build and manage mobile apps with the Bilt AI agent.",
-  "author": { "name": "Bilt", "url": "https://bilt.me" },
+  "author": { "name": "Bilt App Builder", "url": "https://bilt.me" },
   "license": "MIT"
 }
