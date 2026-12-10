@@ -15,5 +15,9 @@
     "app-builder",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://bilt.me/privacy"
+  "privacyPolicyUrl": "https://bilt.me/privacy",
+  "repository": "https://github.com/buildingapplications/mcp",
+  "supportUrl": "https://bilt.me/contact",
+  "documentationUrl": "https://bilt.me/docs/quickstart-mcp",
+  "termsOfServiceUrl": "https://bilt.me/terms"
 }
